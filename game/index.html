@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Starfall Salvage — arcade</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%; background: #05060f;
+    overflow: hidden; font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  }
+  #stage {
+    position: fixed; inset: 0; display: flex; align-items: center; justify-content: center;
+    background: radial-gradient(1200px 700px at 50% 0%, #101736 0%, #05060f 70%);
+  }
+  canvas {
+    display: block; width: min(100vw, calc(100vh * 1.6)); height: min(100vh, calc(100vw / 1.6));
+    background: #070818; box-shadow: 0 0 60px rgba(80, 120, 255, 0.25), 0 0 0 1px #1b2350;
+    cursor: crosshair;
+  }
+  #hint {
+    position: fixed; left: 50%; bottom: 10px; transform: translateX(-50%);
+    color: #5a639a; font-size: 12px; letter-spacing: 0.08em; user-select: none;
+    pointer-events: none; white-space: nowrap;
+  }
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="game" width="960" height="600"></canvas>
+</div>
+<div id="hint">ARROWS / WASD move &nbsp;·&nbsp; SPACE / CLICK fire harpoon &nbsp;·&nbsp; P pause &nbsp;·&nbsp; M mute &nbsp;·&nbsp; R restart</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
